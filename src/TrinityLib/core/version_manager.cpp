@@ -13,7 +13,8 @@ VersionManager::VersionManager(QObject *parent) : QObject(parent) {}
 
 bool VersionManager::isFlatpak() {
     static bool flatpak = QCoreApplication::applicationDirPath().startsWith("/app")
-                          || !qEnvironmentVariableIsEmpty("FLATPAK_ID");
+                          || !qEnvironmentVariableIsEmpty("FLATPAK_ID")
+                          || QFile::exists("/.flatpak-info");
     return flatpak;
 }
 

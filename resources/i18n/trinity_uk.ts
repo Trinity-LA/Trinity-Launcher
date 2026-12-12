@@ -2,24 +2,450 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="uk" sourcelanguage="en">
 <context>
+    <name>CinnabarManager</name>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="226"/>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="344"/>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="650"/>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="821"/>
+        <source>Unknown Cinnabar channel.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="230"/>
+        <source>A Cinnabar release check is already running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="243"/>
+        <source>Checking the %1 channel...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="259"/>
+        <source>Could not check Cinnabar releases: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="272"/>
+        <source>Cinnabar returned an invalid release document.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="276"/>
+        <source>Invalid release document.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="285"/>
+        <source>Cinnabar does not publish an AppImage for this architecture.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="308"/>
+        <source>The %1 release has no %2 asset.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="329"/>
+        <source>Cinnabar returned an empty download URL.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="348"/>
+        <source>A Cinnabar install is already running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="370"/>
+        <source>Cinnabar %1 is already up to date.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="388"/>
+        <source>No Cinnabar release is available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="400"/>
+        <source>Could not write the Cinnabar download.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="419"/>
+        <source>Downloading Cinnabar %1 (%2 MB)...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="472"/>
+        <source>Could not finalize the Cinnabar download.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="488"/>
+        <source>Cinnabar downloaded. Extracting for the first run...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="507"/>
+        <source>Cinnabar is already being extracted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="511"/>
+        <source>Cinnabar is not downloaded yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="537"/>
+        <source>Extracting Cinnabar into persistent storage...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="557"/>
+        <source>Cinnabar extraction failed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="563"/>
+        <source>Cinnabar extraction finished without AppRun.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="579"/>
+        <source>Cinnabar could not be extracted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="629"/>
+        <source>Cinnabar %1 is ready.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="654"/>
+        <source>Microsoft sign-in is already running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="658"/>
+        <source>Download Cinnabar before signing in.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="683"/>
+        <source>Cinnabar&apos;s bedrock-core is missing from the AppImage.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="704"/>
+        <source>Starting Microsoft device sign-in...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="750"/>
+        <source>Checking the saved Microsoft session...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="760"/>
+        <source>Microsoft returned an unsafe sign-in prompt.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="778"/>
+        <source>Microsoft sign-in failed. Try again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="804"/>
+        <source>Sign-in stopped before authentication completed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="815"/>
+        <source>Could not start Cinnabar&apos;s sign-in helper.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="825"/>
+        <source>Cinnabar is already running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="829"/>
+        <source>Download Cinnabar before playing.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="857"/>
+        <source>Cinnabar&apos;s executable is missing.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="878"/>
+        <source>Launching Cinnabar...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/cinnabar_manager.cpp" line="913"/>
+        <source>Cinnabar could not be started: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CinnabarTab</name>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="50"/>
+        <source>Cinnabar (Rust)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="55"/>
+        <source>Independent Rust reimplementation of the Bedrock client. It is not affiliated with Mojang or Microsoft and may trigger anticheats on public servers. The first launch downloads Mojang&apos;s sample resource pack and accepts the Minecraft EULA.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="69"/>
+        <source>Engine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="77"/>
+        <source>Channel:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="79"/>
+        <source>Stable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="80"/>
+        <source>Nightly</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="82"/>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="520"/>
+        <source>Not installed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="84"/>
+        <source>Download / Update</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="99"/>
+        <source>Ready</source>
+        <translation type="unfinished">Готово</translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="108"/>
+        <source>Microsoft account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="116"/>
+        <source>Sign in with Microsoft</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="120"/>
+        <source>Checking session...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="134"/>
+        <source>Open Microsoft&apos;s sign-in page and enter this code:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="150"/>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="446"/>
+        <source>Waiting for Microsoft to confirm...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="155"/>
+        <source>Copy code and open browser</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="167"/>
+        <source>Mods (.wasm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="174"/>
+        <source>Cinnabar loads one WebAssembly component per session. The selected mod is passed as CINNABAR_MOD_COMPONENT.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="189"/>
+        <source>Import mods...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="191"/>
+        <source>Delete selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="202"/>
+        <source>Play with Cinnabar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="211"/>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="251"/>
+        <source>Show console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="250"/>
+        <source>Hide console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="261"/>
+        <source>%1 %2 available (%3 MB).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="292"/>
+        <source>Cinnabar exited with code %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="355"/>
+        <source>Downloading Cinnabar before sign-in...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="371"/>
+        <source>Starting Microsoft sign-in...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="437"/>
+        <source>Code copied. Complete the sign-in in your browser.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="450"/>
+        <source>Enter the code at %1 to sign in.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="454"/>
+        <source>Signed in</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="456"/>
+        <source>Microsoft session saved in the isolated Cinnabar instance.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="458"/>
+        <source>Session: signed in</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="459"/>
+        <source>Microsoft sign-in completed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="530"/>
+        <source>Installed: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="531"/>
+        <source>Downloaded: %1 (pending extraction)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="538"/>
+        <source>Session: saved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="540"/>
+        <source>Session: not signed in</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="565"/>
+        <source>Import Cinnabar mods</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="566"/>
+        <source>WebAssembly components (*.wasm);;All files (*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="578"/>
+        <source>Replace mod</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="579"/>
+        <source>&apos;%1&apos; already exists. Replace it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="591"/>
+        <source>%1 mod(s) imported.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="601"/>
+        <source>Delete mod</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="602"/>
+        <source>Delete &apos;%1&apos; from the Cinnabar instance?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="608"/>
+        <source>Error</source>
+        <translation type="unfinished">Помилка</translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="609"/>
+        <source>Could not delete the selected mod.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/cinnabar_tab.cpp" line="613"/>
+        <source>Mod deleted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>DiscordManager</name>
     <message>
-        <location filename="../../src/TrinityLib/core/discord_manager.cpp" line="129"/>
+        <location filename="../../src/TrinityLib/core/discord_manager.cpp" line="131"/>
         <source>Waiting to start</source>
         <translation>Очікування запуску</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/discord_manager.cpp" line="130"/>
+        <location filename="../../src/TrinityLib/core/discord_manager.cpp" line="132"/>
         <source>In the main menu</source>
         <translation>У головному меню</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/discord_manager.cpp" line="131"/>
         <source>axe_icon</source>
-        <translation>axe_icon</translation>
+        <translation type="vanished">axe_icon</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/discord_manager.cpp" line="132"/>
+        <location filename="../../src/TrinityLib/core/discord_manager.cpp" line="134"/>
         <source>Configuring</source>
         <translation>Налаштування</translation>
     </message>
@@ -28,8 +454,8 @@
     <name>Exporter</name>
     <message>
         <location filename="../../src/TrinityLib/core/exporter.cpp" line="29"/>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="80"/>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="93"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="81"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="94"/>
         <source>Error</source>
         <translation>Помилка</translation>
     </message>
@@ -65,96 +491,102 @@ No: Only exports mods, maps, etc.</source>
         <translation>Файли TAR (*.tar.gz);;Усі файли (*)</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="52"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="53"/>
         <source>Exporting...</source>
         <translation>Експортування...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="56"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="57"/>
         <source>Exporting version...</source>
         <translation>Експортування версії...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="81"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="82"/>
         <source>Could not copy version.</source>
         <translation>Не вдалося скопіювати версію.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="94"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="95"/>
         <source>Could not copy resources.</source>
         <translation>Не вдалося скопіювати ресурси.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="111"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="113"/>
         <source>Version %1 exported as %2</source>
         <translation>Версію %1 експортовано як %2</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="115"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="117"/>
         <source>Export failed:
 </source>
         <translation>Помилка експорту:
 </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="133"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="135"/>
         <source>Select TAR file</source>
         <translation>Вибрати файл TAR</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="134"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="136"/>
         <source>TAR files (*.tar.gz *.tar);;All files (*)</source>
         <translation>Файли TAR (*.tar.gz *.tar);;Усі файли (*)</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="151"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="153"/>
         <source>Warning</source>
         <translation>Попередження</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="152"/>
-        <source>This process may take a while!\nDo you want to continue?</source>
-        <translation>Цей процес може тривати деякий час!\nБажаєте продовжити?</translation>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="154"/>
+        <source>Some data for &apos;%1&apos; already exists and will be overwritten.
+This process may take a while!
+Do you want to continue?</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="164"/>
+        <source>This process may take a while!\nDo you want to continue?</source>
+        <translation type="vanished">Цей процес може тривати деякий час!\nБажаєте продовжити?</translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="167"/>
         <source>Importing...</source>
         <translation>Імпортування...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="168"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="171"/>
         <source>Importing version...</source>
         <translation>Імпортування версії...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="194"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="197"/>
         <source>Extraction failed:
 </source>
         <translation>Помилка виймання:
 </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="251"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="254"/>
         <source>Could not move/copy directory: </source>
         <translation>Не вдалося перемістити/скопіювати каталог: </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="260"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="263"/>
         <source>Could not move/copy file: </source>
         <translation>Не вдалося перемістити/скопіювати файл: </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="302"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="305"/>
         <source>No se pudo mover/copiar directorio de recursos: </source>
         <translation>Не вдалося перемістити/скопіювати каталог ресурсів: </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="311"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="314"/>
         <source>No se pudo mover/copiar archivo de recursos: </source>
         <translation>Не вдалося перемістити/скопіювати файл ресурсів: </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/exporter.cpp" line="333"/>
+        <location filename="../../src/TrinityLib/core/exporter.cpp" line="336"/>
         <source>Version %1 imported successfully.</source>
         <translation>Версію %1 успішно імпортовано.</translation>
     </message>
@@ -231,99 +663,329 @@ No: Only exports mods, maps, etc.</source>
 <context>
     <name>GameLauncher</name>
     <message>
-        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="84"/>
+        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="85"/>
         <source>The game is already running.</source>
         <translation>Гра вже запущена.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="110"/>
+        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="111"/>
         <source>mcpelauncher-client not found.</source>
         <translation>mcpelauncher-client не знайдено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="109"/>
+        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="110"/>
         <source>mcpelauncher-client86 not found.</source>
         <translation>mcpelauncher-client86 не знайдено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="163"/>
+        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="214"/>
         <source>Playing Minecraft Bedrock</source>
         <translation>Грає в Minecraft Bedrock</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="175"/>
+        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="226"/>
         <source>Could not start the game process.</source>
         <translation>Не вдалося запустити процес гри.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="177"/>
+        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="228"/>
         <source>Trinity Launcher Menu</source>
         <translation>Меню Trinity Launcher</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="177"/>
+        <location filename="../../src/TrinityLib/core/game_launcher.cpp" line="228"/>
         <source>Waiting...</source>
         <translation>Очікування...</translation>
     </message>
 </context>
 <context>
+    <name>GdkManager</name>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="170"/>
+        <source>A BedrockOnLinux release check is already running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="181"/>
+        <source>Checking the latest BedrockOnLinux release...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="227"/>
+        <source>GitHub lookup failed (%1). Using the v3.0.2 fallback.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="231"/>
+        <source>Could not check BedrockOnLinux releases: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="253"/>
+        <source>A BedrockOnLinux install is already running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="271"/>
+        <source>BedrockOnLinux %1 is already up to date.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="281"/>
+        <source>No BedrockOnLinux release is available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="292"/>
+        <source>Could not write the BedrockOnLinux download.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="313"/>
+        <source>Downloading BedrockOnLinux %1 (%2 MB)...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="370"/>
+        <source>Could not finalize the BedrockOnLinux download.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="389"/>
+        <source>BedrockOnLinux downloaded. Extracting...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="395"/>
+        <source>BedrockOnLinux is not downloaded yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="416"/>
+        <source>Extracting BedrockOnLinux for Flatpak/native use...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="436"/>
+        <source>BedrockOnLinux could not be extracted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="446"/>
+        <source>BedrockOnLinux extracted without AppRun.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="450"/>
+        <source>BedrockOnLinux %1 is ready.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="466"/>
+        <source>BedrockOnLinux extraction could not start.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="478"/>
+        <source>BedrockOnLinux is already running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="482"/>
+        <source>Download BedrockOnLinux before opening it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="486"/>
+        <source>BedrockOnLinux is not extracted yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="507"/>
+        <source>Starting BedrockOnLinux...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/gdk_manager.cpp" line="541"/>
+        <source>BedrockOnLinux could not be started: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>GdkTab</name>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="41"/>
+        <source>GDK (Windows)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="46"/>
+        <source>Runs the official Minecraft Bedrock GDK build for Windows through Wine/Proton using BedrockOnLinux. It is independent from the Android and Cinnabar engines.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="65"/>
+        <source>Engine status</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="72"/>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="304"/>
+        <source>Not installed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="76"/>
+        <source>Latest release: not checked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="104"/>
+        <source>Ready</source>
+        <translation type="unfinished">Готово</translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="111"/>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="298"/>
+        <source>Open BedrockOnLinux (GDK)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="118"/>
+        <source>Check updates / Reinstall</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="121"/>
+        <source>Open GDK data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="129"/>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="153"/>
+        <source>Show console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="152"/>
+        <source>Hide console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="162"/>
+        <source>Latest release: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="177"/>
+        <source>%1 of %2 MB — %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="191"/>
+        <source>BedrockOnLinux exited with code %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="235"/>
+        <source>Starting BedrockOnLinux...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="252"/>
+        <source>Opening GDK data folder...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="297"/>
+        <source>Running...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="307"/>
+        <source>Downloaded: %1 (pending extraction)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="308"/>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="312"/>
+        <source>unknown</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="311"/>
+        <source>Installed: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="316"/>
+        <source>GDK data: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/gdk_tab.cpp" line="318"/>
+        <source>Wine prefix: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>LauncherWindow</name>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="817"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1010"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1003"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1196"/>
         <source>Error</source>
         <translation>Помилка</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="166"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="174"/>
         <source></source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="216"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="225"/>
         <source>Trinity</source>
         <translation>Trinity</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="223"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1777"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="232"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1974"/>
         <source>Content Manager</source>
         <translation>Менеджер контенту</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="230"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="446"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1778"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="253"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="477"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1977"/>
         <source>Discord</source>
         <translation>Discord</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="237"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="523"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="260"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="554"/>
         <source>About Trinity Launcher</source>
         <translation>Про Trinity Launcher</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="390"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="415"/>
         <source>Ready</source>
         <translation>Готово</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="451"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="482"/>
         <source>Join our community on Discord</source>
         <translation>Приєднуйтесь до нашої спільноти в Discord</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="251"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1417"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1631"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1781"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1857"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="274"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1614"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1828"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1980"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="2056"/>
         <source>Settings</source>
         <translation>Налаштування</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="348"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="373"/>
         <source>Extract</source>
         <translation>Витягти</translation>
     </message>
@@ -332,180 +994,222 @@ No: Only exports mods, maps, etc.</source>
         <translation type="vanished">▶  ГРАТИ</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="485"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="499"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="516"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="530"/>
         <source>Discord Rich Presence</source>
         <translation>Discord Rich Presence</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="528"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="559"/>
         <source>Trinity Launcher is an open-source, community-driven launcher for Minecraft Bedrock. Focused on user freedom and free redistribution, it provides a powerful interface to manage multiple instances, worlds, textures, and mods seamlessly.</source>
         <translation>Trinity Launcher - лаунчер з відкритим кодом для Minecraft Bedrock. Зосереджений на свободі користувача, він забезпечує потужний інтерфейс для керування кількома інстанціями, світами, текстурами та модами.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="562"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="593"/>
         <source>Our Team</source>
         <translation>Наша команда</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="567"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="598"/>
         <source>Trinity is built by a dedicated group of developers, designers, and contributors:</source>
         <translation>Trinity створений відданою групою розробників, дизайнерів та учасників:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="574"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="605"/>
         <source>&lt;b&gt;Crow&lt;/b&gt;: Project Creator &amp; Visionary.</source>
         <translation>&lt;b&gt;Crow&lt;/b&gt;: Творець проєкту та візіонер.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="575"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="606"/>
         <source>&lt;b&gt;JavierC&lt;/b&gt;: Co-Creator &amp; Development Supervisor.</source>
         <translation>&lt;b&gt;JavierC&lt;/b&gt;: Співтворець та керівник розробки.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="576"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="607"/>
         <source>&lt;b&gt;Orta&lt;/b&gt;: Project Supervisor &amp; Software Architect.</source>
         <translation>&lt;b&gt;Orta&lt;/b&gt;: Керівник проєкту та архітектор програмного забезпечення.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="577"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="608"/>
         <source>&lt;b&gt;MrTanuk&lt;/b&gt;: Core Developer.</source>
         <translation>&lt;b&gt;MrTanuk&lt;/b&gt;: Головний розробник.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="578"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="609"/>
         <source>&lt;b&gt;Ezequiel&lt;/b&gt;: Web Design &amp; Frontend Developer.</source>
         <translation>&lt;b&gt;Ezequiel&lt;/b&gt;: Веб-дизайн та Frontend-розробник.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="579"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="610"/>
         <source>&lt;b&gt;KevinRunforrestt&lt;/b&gt;: Documentation, Translation &amp; Support.</source>
         <translation>&lt;b&gt;KevinRunforrestt&lt;/b&gt;: Документація, переклад та підтримка.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="580"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="611"/>
         <source>&lt;b&gt;IoselDev&lt;/b&gt;: AUR Package Maintainer.</source>
         <translation>&lt;b&gt;IoselDev&lt;/b&gt;: Супроводжувач пакета AUR.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="581"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="612"/>
         <source>&lt;b&gt;HylianSoul&lt;/b&gt;: Catalan Translation &amp; Community Support.</source>
         <translation>&lt;b&gt;HylianSoul&lt;/b&gt;: Переклад на каталонську та підтримка спільноти.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="582"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="613"/>
         <source>&lt;b&gt;BrokenByteOfCode&lt;/b&gt;: Ukrainian Translation</source>
         <translation>&lt;b&gt;BrokenByteOfCode&lt;/b&gt;: Переклад на українську</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="583"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="614"/>
         <source>&lt;b&gt;Future Contributor&lt;/b&gt;: This spot is reserved for you. Join us!</source>
         <translation>&lt;b&gt;Майбутній учасник&lt;/b&gt;: Це місце зарезервовано для вас. Приєднуйтесь!</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="594"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="625"/>
         <source>Special Thanks</source>
         <translation>Особлива подяка</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="599"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="630"/>
         <source>We would like to express our sincere gratitude to the team behind the &lt;b&gt;Unofficial NIX Launcher for Minecraft&lt;/b&gt;. Their work provides the essential runtime to run Minecraft, which has been fundamental to the development of this project.</source>
         <translation>Висловлюємо щиру подяку команді &lt;b&gt;Unofficial NIX Launcher for Minecraft&lt;/b&gt;. Їхня робота забезпечує необхідне середовище для запуску Minecraft.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="748"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="682"/>
+        <source>Right-click to reorder tabs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="785"/>
+        <source>Move up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="787"/>
+        <source>Move down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="790"/>
+        <source>Move to start</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="792"/>
+        <source>Move to end</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="795"/>
+        <source>Reset default order</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="934"/>
         <source>Bedrock Edition</source>
         <translation>Bedrock Edition</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="772"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="958"/>
         <source>Incompatible APK</source>
         <translation>Несумісна APK</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="789"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="975"/>
         <source>Extracting Version...</source>
         <translation>Виймання Версії...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="863"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1049"/>
         <source>Environment Parameters — </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="883"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1069"/>
         <source>Environment Variables</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="891"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1077"/>
         <source>One variable per line, or space-separated. Example:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="944"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1130"/>
         <source>Cancel</source>
         <translation type="unfinished">Скасувати</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="945"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1131"/>
         <source>Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1150"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1341"/>
         <source>No se pudo crear el archivo de acceso directo en:
 </source>
         <translation>Не вдалося створити файл ярлика в:
 </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="465"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="496"/>
         <source>Click to copy the link</source>
         <translation>Клацніть для копіювання посилання</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="358"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="239"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1975"/>
+        <source>Cinnabar (Rust)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="246"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1976"/>
+        <source>GDK (Windows)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="383"/>
         <source>PLAY</source>
         <translation>грати</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="471"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="502"/>
         <source>✓ Copied!</source>
         <translation>✓ Скопійовано!</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="500"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="531"/>
         <source>Close and reopen the launcher to apply the configuration.</source>
         <translation>Закрийте та відкрийте лаунчер знову для застосування конфігурації.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="740"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="926"/>
         <source>No versions</source>
         <translation>Немає версій</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="743"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="929"/>
         <source>No versions installed.</source>
         <translation>Немає встановлених версій.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="754"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="940"/>
         <source>Selected: %1 | Path: %2</source>
         <translation>Вибрано: %1 | Шлях: %2</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="779"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="847"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="981"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="992"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="998"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1075"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="965"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1033"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1167"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1178"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1184"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1261"/>
         <source>Warning</source>
         <translation>Попередження</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="780"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="966"/>
         <source>A version named &apos;%1&apos; already exists.
 Replace it?</source>
         <translation>Версія з назвою &apos;%1&apos; вже існує.
@@ -516,34 +1220,34 @@ Replace it?</source>
         <translation type="vanished">Виймання APK...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="793"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="979"/>
         <source>Extracting version...</source>
         <translation>Виймання версії...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="818"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1004"/>
         <source>Extraction failed:
 </source>
         <translation>Помилка виймання:
 </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="822"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1016"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1161"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1008"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1202"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1352"/>
         <source>Success</source>
         <translation>Успіх</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="823"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1009"/>
         <source>Version extracted successfully!</source>
         <translation>Версію успішно вийнято!</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="848"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="982"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="993"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1076"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1034"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1168"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1179"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1262"/>
         <source>No version selected.</source>
         <translation>Версію не вибрано.</translation>
     </message>
@@ -556,7 +1260,7 @@ Replace it?</source>
         <translation type="vanished">Параметри запуску (перед mcpelauncher-client):</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="964"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1150"/>
         <source>Could not save configuration:
 </source>
         <translation>Не вдалося зберегти конфігурацію:
@@ -567,217 +1271,216 @@ Replace it?</source>
         <translation type="vanished">Конфігурацію збережено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="972"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1158"/>
         <source>Configuration of %1 updated.</source>
         <translation>Конфігурацію %1 оновлено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="999"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1185"/>
         <source>Are you sure you want to delete version &apos;%1&apos;?
 This action cannot be undone.</source>
         <translation>Ви впевнені, що хочете видалити версію &apos;%1&apos;?
 Цю дію неможливо скасувати.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1011"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1197"/>
         <source>Could not delete version:
 </source>
         <translation>Не вдалося видалити версію:
 </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1017"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1203"/>
         <source>Version deleted successfully.</source>
         <translation>Версію успішно видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1020"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1206"/>
         <source>Version %1 deleted.</source>
         <translation>Версію %1 видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1087"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1273"/>
         <source>Version &apos;%1&apos; is not valid or complete.</source>
         <translation>Версія &apos;%1&apos; не є коректною або повною.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1101"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1287"/>
         <source>Confirm</source>
         <translation>Підтвердити</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1103"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1289"/>
         <source>A shortcut for &apos;%1&apos; already exists.
 Replace it?</source>
         <translation>Ярлик для &apos;%1&apos; вже існує.
 Замінити його?</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1162"/>
         <source>Shortcut created in Downloads folder</source>
-        <translation>Ярлик створено у папці Завантаження</translation>
+        <translation type="vanished">Ярлик створено у папці Завантаження</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1180"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1371"/>
         <source>Restart required</source>
         <translation>Необхідний перезапуск</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1181"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1372"/>
         <source>The language will change to &apos;%1&apos;.
 Do you want to restart the application now to apply the changes?</source>
         <translation>Мова зміниться на &apos;%1&apos;.
 Бажаєте перезапустити застосунок зараз для застосування змін?</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1425"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1622"/>
         <source>Language</source>
         <translation>Мова</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1436"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1633"/>
         <source>Interface language:</source>
         <translation>Мова інтерфейсу:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1544"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1741"/>
         <source>UI Colors</source>
         <translation>Кольори інтерфейсу</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1581"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1778"/>
         <source>Click to change color</source>
         <translation>Клацніть для зміни кольору</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1591"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1788"/>
         <source>Select Color</source>
         <translation>Вибрати колір</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1608"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1805"/>
         <source>Accent color</source>
         <translation>Колір акценту</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1609"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1806"/>
         <source>Background color</source>
         <translation>Колір фону</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1610"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1807"/>
         <source>Panel color</source>
         <translation>Колір панелі</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1611"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1808"/>
         <source>Hover / border color</source>
         <translation>Колір наведення / межі</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1612"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1809"/>
         <source>Button hover color</source>
         <translation>Колір наведення кнопок</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1613"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1810"/>
         <source>Muted text color</source>
         <translation>Колір приглушеного тексту</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1614"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1811"/>
         <source>Text color</source>
         <translation>Колір тексту</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1619"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1816"/>
         <source>Reset Colors to Default</source>
         <translation>Скинути кольори до стандартних</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1632"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1829"/>
         <source>Colors reset to default. Reopen Settings to see the updated previews.</source>
         <translation>Кольори скинуто до стандартних. Відкрийте Налаштування знову для перегляду.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1644"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1841"/>
         <source>Wallpaper</source>
         <translation>Шпалери</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1673"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1736"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1870"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1933"/>
         <source>Default background</source>
         <translation>Стандартний фон</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1680"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1804"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1877"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="2003"/>
         <source>Change...</source>
         <translation>Змінити...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1684"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1881"/>
         <source>Reset</source>
         <translation>Скинути</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1704"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1901"/>
         <source>Select background image</source>
         <translation>Вибрати фонове зображення</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1705"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1902"/>
         <source>Images (*.png *.jpg *.jpeg *.bmp *.webp);;All files (*)</source>
         <translation>Зображення (*.png *.jpg *.jpeg *.bmp *.webp);;Всі файли (*)</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1753"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1950"/>
         <source>Sidebar Icons</source>
         <translation>Іконки бічної панелі</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1762"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1959"/>
         <source>You can customize the sidebar icons. The app logo is fixed and cannot be changed.</source>
         <translation>Ви можете налаштувати іконки бічної панелі. Логотип застосунку фіксований.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1776"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1973"/>
         <source>Trinity (Home)</source>
         <translation>Trinity (Головна)</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1779"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1978"/>
         <source>About</source>
         <translation>Про програму</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1816"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="2015"/>
         <source>Select Icon</source>
         <translation>Вибрати іконку</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1817"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="2016"/>
         <source>Images (*.png *.svg *.ico *.jpg);;All files (*)</source>
         <translation>Зображення (*.png *.svg *.ico *.jpg);;Всі файли (*)</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1848"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="2047"/>
         <source>Reset Icons to Default</source>
         <translation>Скинути іконки до стандартних</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1858"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="2057"/>
         <source>Icons reset to default. Reopen Settings to see the updated previews.</source>
         <translation>Іконки скинуто до стандартних. Відкрийте Налаштування знову для перегляду.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="62"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="66"/>
         <source>Trinity Launcher</source>
         <translation>Trinity Launcher</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="63"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="67"/>
         <source>This project is currently being maintained by a single developer.
 
 If you want to help or support, you can donate!</source>
@@ -786,13 +1489,18 @@ If you want to help or support, you can donate!</source>
 Якщо ви хочете допомогти або підтримати, ви можете зробити пожертву!</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="244"/>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1780"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="267"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1979"/>
         <source>Log</source>
         <translation>Журнал</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1878"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="1353"/>
+        <source>Shortcut created in Downloads folder: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="2077"/>
         <source>Log Output</source>
         <translation>Вивід журналу</translation>
     </message>
@@ -801,321 +1509,458 @@ If you want to help or support, you can donate!</source>
         <translation type="vanished">Очистити журнал</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="541"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="572"/>
         <source>This project is currently being maintained by a single developer. If you want to help or support, you can donate!</source>
         <translation>Цей проект зараз підтримується одним розробником. Якщо ви хочете допомогти або підтримати, ви можете зробити пожертву!</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="548"/>
+        <location filename="../../src/TrinityLib/ui/windows/launcher_window.cpp" line="579"/>
         <source>DONAR</source>
         <translation>ДОНАТИ</translation>
     </message>
 </context>
 <context>
+    <name>PackInstaller</name>
+    <message>
+        <location filename="../../src/TrinityLib/core/pack_installer.cpp" line="26"/>
+        <source>The selected path does not exist.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/pack_installer.cpp" line="32"/>
+        <source>Could not create destination directory.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/pack_installer.cpp" line="40"/>
+        <source>Item already exists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/pack_installer.cpp" line="46"/>
+        <source>Could not delete existing directory.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/pack_installer.cpp" line="51"/>
+        <source>Could not delete existing file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/pack_installer.cpp" line="65"/>
+        <source>Failed to copy file or directory.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>TrinitoWindow</name>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="44"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="49"/>
         <source>Behavior Pack (mods)</source>
         <translation>Пакет поведінки (моди)</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="45"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="50"/>
         <source>Mods</source>
         <translation>Моди</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="46"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="51"/>
         <source>Resource Pack</source>
         <translation>Пакет ресурсів</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="33"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="38"/>
         <source>Content Manager for Bedrock</source>
         <translation> Менеджер вмісту для Bedrock</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="41"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="46"/>
         <source>Instances</source>
         <translation>Екземпляри</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="47"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="52"/>
         <source>Textures</source>
         <translation>Текстури</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="48"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="53"/>
         <source>Development</source>
         <translation>Розробка</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="49"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="54"/>
         <source>Worlds</source>
         <translation>Світи</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="51"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="56"/>
         <source>Shaders/Libs</source>
         <translation>Шейдери/Бібліотеки</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="53"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="58"/>
         <source>Directory</source>
         <translation>Directory</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="68"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="60"/>
+        <source>Fixes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="127"/>
         <source>Installed versions:</source>
         <translation>Встановлені версії:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="72"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="131"/>
         <source>Actions</source>
         <translation>Дії</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="128"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="187"/>
         <source>Could not delete version:
 </source>
         <translation>Не вдалося видалити версію:
 </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="169"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="228"/>
         <source>Create shortcut</source>
         <translation>Створити ярлик</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="170"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="229"/>
         <source>Creates a .desktop shortcut in Downloads for the selected version.</source>
         <translation>Створює ярлик .desktop у Завантаженнях для обраної версії.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="171"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="230"/>
         <source>Environment Parameters</source>
         <translation>Параметри середовища</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="172"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="231"/>
         <source>Edit launch arguments and environment variables.</source>
         <translation>Редагувати аргументи запуску та змінні середовища.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="173"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="239"/>
+        <source>Backups</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="246"/>
         <source>Import</source>
         <translation>Імпортувати</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="174"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="247"/>
         <source>Import a previously exported version archive.</source>
         <translation>Імпортувати раніше експортований архів версії.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="175"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="248"/>
         <source>Export</source>
         <translation>Експортувати</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="176"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="249"/>
         <source>Export the selected version as an archive.</source>
         <translation>Експортувати обрану версію як архів.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="236"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="251"/>
+        <source>GPU for this version:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="263"/>
+        <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="266"/>
+        <source>iGPU : GPU integrada</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="267"/>
+        <source>iGPU : </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="271"/>
+        <source>dGPU : GPU dedicada</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="272"/>
+        <source>dGPU : </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="360"/>
         <source>List of installed %1:</source>
         <translation>Список встановлених %1:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="255"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="470"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="746"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="379"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="594"/>
         <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="869"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="992"/>
         <source>Refresh List</source>
         <translation>Оновити список</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="431"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="555"/>
         <source>Install new </source>
         <translation>Встановити новий </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="434"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="558"/>
         <source>Select file...</source>
         <translation>Вибрати файл...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="439"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="563"/>
         <source>Select pack</source>
         <translation>Вибрати пакет</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="451"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="575"/>
         <source>Manage </source>
         <translation>Керувати </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="451"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="575"/>
         <source> installed:</source>
         <translation> встановлено:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="476"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="600"/>
         <source>Delete Selected</source>
         <translation>Видалити Вибране</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="479"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="486"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="612"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="619"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="660"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="667"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="756"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="763"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="796"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1110"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1166"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1177"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1228"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="603"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="610"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="736"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="743"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="784"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="791"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="879"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="886"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="919"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1233"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1289"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1300"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1351"/>
         <source>Warning</source>
         <translation>Попередження</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="480"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="604"/>
         <source>No element selected.</source>
         <translation>Не вибрано елемент.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="487"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="611"/>
         <source>Are you sure you want to delete &apos;%1&apos;?
 This action cannot be undone.</source>
         <translation>Ви впевнені, що хочете видалити &apos;%1&apos;?
 Цю дію неможливо скасувати.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="510"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="634"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="767"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="815"/>
         <source>&apos;%1&apos; deleted successfully.</source>
         <translation>&apos;%1&apos; успішно видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="539"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="663"/>
         <source>Add Development Behavior Pack (file)...</source>
         <translation>Додати пакет поведінки для розробки (файл)...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="542"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="666"/>
         <source>Add Development Behavior Pack</source>
         <translation>Додати пакет поведінки для розробки</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="553"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="677"/>
         <source>Add Development Resource Pack (file)...</source>
         <translation>Додати пакет ресурсів для розробки (файл)...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="556"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="680"/>
         <source>Add Development Resource Pack</source>
         <translation>Додати пакет ресурсів для розробки</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="570"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="694"/>
         <source>Manage Development Packs:</source>
         <translation>Керування пакетами розробки:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="596"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="720"/>
         <source>Refresh Lists</source>
         <translation>Оновити списки</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="608"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="732"/>
         <source>Delete Selected Behavior Pack</source>
         <translation>Видалити вибраний пакет поведінки</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="613"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="737"/>
         <source>No Behavior Pack selected.</source>
         <translation>Не вибрано жодного пакета поведінки.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="620"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="744"/>
         <source>Are you sure you want to delete Behavior Pack &apos;%1&apos;?
 This action cannot be undone.</source>
         <translation>Ви впевнені, що хочете видалити пакет поведінки &apos;%1&apos;?
 Цю дію неможливо скасувати.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="643"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="691"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1511"/>
+        <source>Black Screen Fix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1526"/>
+        <source>Force newer GL/GLES versions and allow mid-module GLSL extensions to fix black screen issues.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1550"/>
+        <source>Vibrants Fix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1563"/>
+        <source>Report the GPU as an Adreno 740 so vibrant shaders run.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1586"/>
+        <source>Old Intel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1601"/>
+        <source>Intel GPUs older than the 4th generation (Core i3/i5/i7 up to 3rd gen, Core 2, Pentium 4, etc.).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1625"/>
+        <source>Nvidia</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1640"/>
+        <source>Force NVIDIA GPU rendering via PRIME offload.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1663"/>
+        <source>Zink Vulkan</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1678"/>
+        <source>OpenGL-over-Vulkan driver via Zink (Mesa).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1701"/>
+        <source>GL/VK Multi Thread</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1716"/>
+        <source>Enable threaded GL and ANV sparse resources for better FPS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>deleted successfully.</source>
-        <translation>успішно видалено.</translation>
+        <translation type="vanished">успішно видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="649"/>
         <source>Could not delete</source>
-        <translation>Не вдалося видалити</translation>
+        <translation type="vanished">Не вдалося видалити</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="656"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="780"/>
         <source>Delete Selected Resource Pack</source>
         <translation>Видалити вибраний пакет ресурсів</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="661"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="785"/>
         <source>No Resource Pack selected.</source>
         <translation>Не вибрано жодного пакета ресурсів.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="668"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="792"/>
         <source>Are you sure you want to delete Resource Pack &apos;%1&apos;?
 This action cannot be undone.</source>
         <translation>Ви впевнені, що хочете видалити пакет ресурсів &apos;%1&apos;?
 Цю дію неможливо скасувати.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="713"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="821"/>
+        <source>Could not delete Resource Pack &apos;%1&apos;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="836"/>
         <source>Saved Worlds</source>
         <translation>Збережені Світи</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="718"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="841"/>
         <source>Add world folder...</source>
         <translation>Додати папку світу...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="723"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="846"/>
         <source>Select world folder</source>
         <translation>Вибрати папку світу</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="732"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="855"/>
         <source>Manage Worlds:</source>
         <translation>Керувати Світами:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="753"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="876"/>
         <source>Delete Selected World</source>
         <translation>Видалити Вибраний Світ</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="757"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="880"/>
         <source>No world selected.</source>
         <translation>Не вибрано світ.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="764"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="887"/>
         <source>Are you sure you want to delete world &apos;%1&apos;?
 This action cannot be undone.</source>
         <translation>Ви впевнені, що хочете видалити світ &apos;%1&apos;?
 Цю дію неможливо скасувати.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="777"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="900"/>
         <source>World deleted successfully.</source>
         <translation>Світ успішно видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="797"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="920"/>
         <source>An item named:
 %1
 already exists.
@@ -1128,179 +1973,179 @@ Replace it?</source>
 Замінити його?</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="814"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="937"/>
         <source>%1 installed successfully in:
 %2</source>
         <translation>%1 успішно встановлено в:
 %2</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="819"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="942"/>
         <source>Installation failed:
 </source>
         <translation>Помилка встановлення:
 </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="847"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="970"/>
         <source>Installed Shaders</source>
         <translation>Встановлені Шейдери</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="860"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="983"/>
         <source>Install Shaderpack...</source>
         <translation>Встановити шейдерпак...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="865"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="988"/>
         <source>Delete all Shaders</source>
         <translation>Видалити всі шейдери</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="886"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1009"/>
         <source>Manage Libs</source>
         <translation>Керувати Бібліотеками</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="896"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1019"/>
         <source>Available libs:</source>
         <translation>Доступні бібліотеки:</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="903"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1026"/>
         <source>Download Selected Lib</source>
         <translation>Завантажити вибрану бібліотеку</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="912"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1035"/>
         <source>Installed libs (✓ = active):</source>
         <translation>Встановлені бібліотеки (✓ = активна):</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="919"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1042"/>
         <source>Delete Selected Lib</source>
         <translation>Видалити вибрану бібліотеку</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="995"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1118"/>
         <source>(0 libs installed)</source>
         <translation>(0 бібліотек встановлено)</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1044"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1167"/>
         <source>Could not change lib state: </source>
         <translation>Не вдалося змінити стан бібліотеки: </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1077"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1200"/>
         <source>Could not extract .mcpack file.</source>
         <translation>Не вдалося витягти файл .mcpack.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1111"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1234"/>
         <source>Could not copy </source>
         <translation>Не вдалося скопіювати </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1122"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1245"/>
         <source>Shaderpack installed successfully.</source>
         <translation>Shaderpack успішно встановлено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1132"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1141"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1255"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1264"/>
         <source>Info</source>
         <translation>Інформація</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1133"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1142"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1256"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1265"/>
         <source>No shaders installed.</source>
         <translation>Не встановлено жодного шейдера.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1147"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1270"/>
         <source>Confirm</source>
         <translation>Підтвердити</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1148"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1271"/>
         <source>Are you sure you want to delete ALL installed shaders (%1 files)?
 This action cannot be undone.</source>
         <translation>Ви впевнені, що хочете видалити ВСІ встановлені шейдери (файлів: %1)?
 Цю дію неможливо скасувати.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1164"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1287"/>
         <source>%1 shader(s) deleted successfully.</source>
         <translation>%1 шейдер(ів) успішно видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1167"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1290"/>
         <source>%1 shader(s) deleted. %2 could not be deleted.</source>
         <translation>%1 шейдер(ів) видалено. %2 не вдалося видалити.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1178"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1301"/>
         <source>Please select a lib to download.</source>
         <translation>Будь ласка, виберіть бібліотеку для завантаження.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1194"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1317"/>
         <source>Downloading </source>
         <translation>Завантаження </translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1194"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1317"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1216"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1339"/>
         <source>Could not download the lib.</source>
         <translation>Не вдалося завантажити бібліотеку.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1222"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1345"/>
         <source>Lib installed successfully.</source>
         <translation>Бібліотеку успішно встановлено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1229"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1352"/>
         <source>Please select a lib to delete.</source>
         <translation>Будь ласка, виберіть бібліотеку для видалення.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1239"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1362"/>
         <source>Deleted</source>
         <translation>Видалено</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1240"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1363"/>
         <source> has been deleted.</source>
         <translation> видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1244"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1367"/>
         <source>Could not delete </source>
         <translation>Не вдалося видалити</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="509"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="642"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="690"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="776"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="813"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1121"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1163"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1221"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="633"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="766"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="814"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="899"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="936"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1244"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1286"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1344"/>
         <source>Success</source>
         <translation>Успіх</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="440"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="543"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="557"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="564"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="667"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="681"/>
         <source>Archivos compatibles (*.zip *.mcpack);;Todos los archivos (*)</source>
         <translation>Сумісні файли (*.zip *.mcpack);;Усі файли (*)</translation>
     </message>
@@ -1309,37 +2154,42 @@ This action cannot be undone.</source>
         <translation type="vanished">&apos;%1&apos; успішно видалено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="530"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="654"/>
         <source>Development Packs</source>
         <translation>Пакети розробника</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1259"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="773"/>
+        <source>Could not delete &apos;%1&apos;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1382"/>
         <source>Data Directory</source>
         <translation>Каталог даних</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1264"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1387"/>
         <source>This is where Minecraft Bedrock stores your worlds, packs, and other user data.</source>
         <translation>Тут Minecraft Bedrock зберігає ваші світи, пакети та інші дані користувача.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1274"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1397"/>
         <source>Flatpak installation</source>
         <translation>Встановлення Flatpak</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1276"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1399"/>
         <source>AppImage installation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1280"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1403"/>
         <source>macOS installation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1284"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1407"/>
         <source>Native installation</source>
         <translation>Нативне встановлення</translation>
     </message>
@@ -1348,24 +2198,26 @@ This action cannot be undone.</source>
         <translation type="vanished">Не знайдено — можливо, лаунчер ще не запускався</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1313"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1436"/>
         <source>Open Location</source>
         <translation>Відкрити розташування</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1333"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1340"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1456"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1463"/>
         <source>Copy Path</source>
         <translation>Скопіювати шлях</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1338"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1461"/>
         <source>✓ Copied!</source>
         <translation>✓ Скопійовано!</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="128"/>
-        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1043"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="187"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="772"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="820"/>
+        <location filename="../../src/TrinityLib/ui/windows/trinito_window.cpp" line="1166"/>
         <source>Error</source>
         <translation>Помилка</translation>
     </message>
@@ -1373,37 +2225,52 @@ This action cannot be undone.</source>
 <context>
     <name>VersionManager</name>
     <message>
-        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="223"/>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="227"/>
         <source>This APK cannot be run on your device. Try another one compatible with your processor (architecture).</source>
         <translation>Цю APK не можна запустити на вашому пристрої. Спробуйте іншу, сумісну з вашим процесором (архітектурою).</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="267"/>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="242"/>
+        <source>Could not create destination directory.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="259"/>
+        <source>mcpelauncher-extract not found.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="269"/>
+        <source>Could not start the extraction process.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="274"/>
         <source>Starting extraction...</source>
         <translation>Початок виймання...</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="278"/>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="285"/>
         <source>Extraction completed.</source>
         <translation>Виймання завершено.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="282"/>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="289"/>
         <source>Unknown error during extraction.</source>
         <translation>Невідома помилка під час виймання.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="284"/>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="291"/>
         <source>Error during extraction.</source>
         <translation>Помилка під час виймання.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="293"/>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="300"/>
         <source>Could not delete version.</source>
         <translation>Не вдалося видалити версію.</translation>
     </message>
     <message>
-        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="306"/>
+        <location filename="../../src/TrinityLib/core/version_manager.cpp" line="313"/>
         <source>Could not save configuration.</source>
         <translation>Не вдалося зберегти конфігурацію.</translation>
     </message>

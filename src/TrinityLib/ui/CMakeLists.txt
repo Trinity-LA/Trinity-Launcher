@@ -2,11 +2,14 @@
 set(UI_HEADERS
     "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/windows/launcher_window.hpp"
     "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/windows/trinito_window.hpp"
+    "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/windows/cinnabar_tab.hpp"
+    "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/windows/gdk_tab.hpp"
     "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/dialogs/extract_dialog.hpp"
     "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/widgets/version_selector.hpp"
     "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/app_helpers.hpp")
 
 set(UI_SOURCES windows/launcher_window.cpp windows/trinito_window.cpp
+               windows/cinnabar_tab.cpp windows/gdk_tab.cpp
                dialogs/extract_dialog.cpp widgets/version_selector.cpp)
 
 add_library(TrinityUI STATIC ${UI_SOURCES} ${UI_HEADERS})
@@ -25,5 +28,5 @@ target_include_directories(TrinityUI
 
 target_link_libraries(
   TrinityUI
-  PUBLIC Qt6::Core Qt6::Widgets Qt6::Concurrent
+  PUBLIC Qt6::Core Qt6::Widgets Qt6::Concurrent Qt6::Network
   PRIVATE TrinityCore)

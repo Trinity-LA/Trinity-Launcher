@@ -42,6 +42,22 @@ sudo make install
 ```
 *After this step, the executables `mcpelauncher-client` and `mcpelauncher-extract` will be available on the system.*
 
+### Alternative engines managed by Trinity
+
+Trinity also manages two independent engines without replacing `mcpelauncher`:
+
+- **[Cinnabar](https://github.com/cinnabar-mc/cinnabar):** community Rust client
+  for Minecraft Bedrock with `wgpu` rendering, a Go networking core and
+  sandboxed WebAssembly (`.wasm`) mods.
+- **[BedrockOnLinux](https://github.com/Wyze3306/BedrockOnLinux):** community
+  launcher and tools that run the official Minecraft Bedrock GDK build for
+  Windows on Linux through Wine/Proton.
+
+Each engine is downloaded at runtime into its own directory under
+`$XDG_DATA_HOME/trinity-launcher/engines/` and receives an isolated `HOME`,
+`XDG_CONFIG_HOME` and data root. See [CREDITS.md](../CREDITS.md) for links and
+project acknowledgments.
+
 ---
 
 ## 2. Understanding the Dependencies

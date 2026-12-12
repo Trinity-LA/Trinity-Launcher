@@ -14,6 +14,8 @@
 #include <QVBoxLayout>
 #include <QWidget>
 #include <QMouseEvent>
+#include <QStringList>
+#include <QVector>
 
 class LauncherWindow : public QWidget {
         Q_OBJECT
@@ -78,8 +80,11 @@ class LauncherWindow : public QWidget {
         // Top Bar
         QPushButton *extractButton;
         QStackedWidget *contentStack;
+        QVBoxLayout *m_sidebarLayout = nullptr;
         QPushButton *sidebarTrinityBtn;
         QPushButton *sidebarContentBtn;
+        QPushButton *sidebarCinnabarBtn;
+        QPushButton *sidebarGdkBtn;
         QPushButton *sidebarDiscordBtn;
         QPushButton *sidebarAboutBtn;
         QPushButton *sidebarLogBtn;
@@ -94,6 +99,28 @@ class LauncherWindow : public QWidget {
         QTextEdit *logTextEdit;            // Log output display
 
         GameLauncher *m_gameLauncher;
+
+        struct TabEntry {
+            QString id;
+            QPushButton *button;
+            int pageIndex;
+        };
+        QVector<TabEntry> m_tabs;
+        QStringList m_tabOrder;
+        QString m_activeTabId;
+
+        void registerTabs();
+        void loadTabOrder();
+        void applyTabOrder(const QStringList &order, bool persist);
+        QStringList defaultTabOrder() const;
+        void rebuildSidebarLayout();
+        void activateTab(const QString &id);
+        void showTabMenu(const QString &id, const QPoint &position);
+        void moveTabBy(const QString &id, int delta);
+        void moveTabTo(const QString &id, int index);
+        int pageIndexForId(const QString &id) const;
+        QPushButton *tabButtonForId(const QString &id) const;
+        QString tabOrderSettingsPath() const;
 
         void setupUi();
         void setupConnections();
