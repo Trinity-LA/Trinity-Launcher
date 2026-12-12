@@ -36,9 +36,9 @@
     <launchable type="desktop-id">com.trench.trinity.launcher.desktop</launchable>
 
     <releases>
-        <release version="9.0.67" date="2026-12-09">
+        <release version="9.0.70" date="2026-12-12">
             <description>
-                <p>26.70+ is READY + SUPPORT TAG AND FIXES!!</p>
+                <p>26.70+ is READY + SUPPORT TAG AND added RUST RUNTIME AND GDK VERSION!!</p>
             </description>
         </release>
     </releases>
