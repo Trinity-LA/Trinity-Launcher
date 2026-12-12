@@ -12,7 +12,8 @@ If you have an ARM-based device, you won't have any problems with the new versio
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-green)]()
 
 **Trinity Launcher** is a modular graphical environment designed to manage and run Minecraft: Bedrock Edition natively on Linux environments.
-<img width="1024" height="740" alt="image psd" src="https://github.com/user-attachments/assets/b505c732-1d44-426d-a538-4c05d82cee18" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2b8536ee-cec2-49bf-8fda-67a78da2ab79" />
+
 
 
 ---
