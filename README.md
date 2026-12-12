@@ -30,6 +30,19 @@ If you have an ARM-based device, you won't have any problems with the new versio
 
 > **Special Acknowledgments:** Trinity is built upon the technical foundation of the [mcpelauncher-manifest](https://github.com/minecraft-linux) project.
 
+### Community engines
+
+Trinity can download, isolate and launch several community engines. Each one
+keeps its own data directory, configuration and process environment:
+
+| Engine | Runs | Project |
+| --- | --- | --- |
+| **mcpelauncher** | Android builds of Minecraft Bedrock on Linux/macOS | [minecraft-linux/mcpelauncher-manifest](https://github.com/minecraft-linux/mcpelauncher-manifest) |
+| **Cinnabar** | A community Rust client for Bedrock with WebAssembly mods | [cinnabar-mc/cinnabar](https://github.com/cinnabar-mc/cinnabar) |
+| **BedrockOnLinux** | The official Windows GDK build through Wine/Proton | [Wyze3306/BedrockOnLinux](https://github.com/Wyze3306/BedrockOnLinux) |
+
+Full credits, licenses and disclaimers are in [CREDITS.md](CREDITS.md).
+
 ---
 
 ## Installation

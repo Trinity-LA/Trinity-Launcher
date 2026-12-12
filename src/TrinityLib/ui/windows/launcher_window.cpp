@@ -5,8 +5,11 @@
 #include "TrinityLib/core/version_config.hpp"
 #include "TrinityLib/core/version_manager.hpp"
 #include "TrinityLib/ui/dialogs/extract_dialog.hpp"
+#include "TrinityLib/ui/windows/cinnabar_tab.hpp"
+#include "TrinityLib/ui/windows/gdk_tab.hpp"
 
 #include <QFont>
+#include <QAction>
 #include <QApplication>
 #include <QCheckBox>
 #include <QClipboard>
@@ -26,6 +29,7 @@
 #include <QLineEdit>
 #include <QListWidget>
 #include <QLocale>
+#include <QMenu>
 #include <QMessageBox>
 #include <QPainter>
 #include <QPixmap>
@@ -74,16 +78,7 @@ LauncherWindow::LauncherWindow(QWidget *parent)
                 this->activateWindow();
 
                 // 2. Saltar a la pestaña de Logs
-                const int logIndex = 4;
-                contentStack->setCurrentIndex(logIndex);
-                QPushButton *btns[] = {sidebarTrinityBtn, sidebarContentBtn,
-                                       sidebarDiscordBtn, sidebarAboutBtn,
-                                       sidebarLogBtn, sidebarSettingsBtn};
-                for (int i = 0; i < 6; ++i) {
-                    btns[i]->setObjectName(i == logIndex ? "SidebarBtnActive" : "SidebarBtn");
-                    btns[i]->style()->unpolish(btns[i]);
-                    btns[i]->style()->polish(btns[i]);
-                }
+                activateTab(QStringLiteral("log"));
             });
 
     // Connect game output to log widget
@@ -124,6 +119,8 @@ LauncherWindow::LauncherWindow(QWidget *parent)
         struct { QString key; QPushButton *btn; } iconMap[] = {
             { "icon/trinity", sidebarTrinityBtn },
             { "icon/content", sidebarContentBtn },
+            { "icon/cinnabar", sidebarCinnabarBtn },
+            { "icon/gdk",     sidebarGdkBtn     },
             { "icon/discord", sidebarDiscordBtn },
             { "icon/about",   sidebarAboutBtn   },
             { "icon/log",     sidebarLogBtn     },
@@ -216,9 +213,9 @@ void LauncherWindow::setupUi() {
     QWidget *sidebar = new QWidget();
     sidebar->setObjectName("Sidebar");
     sidebar->setFixedWidth(52);
-    QVBoxLayout *sidebarLayout = new QVBoxLayout(sidebar);
-    sidebarLayout->setContentsMargins(0, 8, 0, 8);
-    sidebarLayout->setSpacing(4);
+    m_sidebarLayout = new QVBoxLayout(sidebar);
+    m_sidebarLayout->setContentsMargins(0, 8, 0, 8);
+    m_sidebarLayout->setSpacing(4);
 
     sidebarTrinityBtn = new QPushButton(QIcon(":/icons/cube-w"), "");
     sidebarTrinityBtn->setObjectName("SidebarBtnActive");
@@ -233,6 +230,20 @@ void LauncherWindow::setupUi() {
     sidebarContentBtn->setFixedSize(52, 48);
     sidebarContentBtn->setCursor(Qt::PointingHandCursor);
     sidebarContentBtn->setToolTip(tr("Content Manager"));
+
+    sidebarCinnabarBtn = new QPushButton(QIcon(":/icons/rust"), "");
+    sidebarCinnabarBtn->setObjectName("SidebarBtn");
+    sidebarCinnabarBtn->setIconSize(QSize(26, 26));
+    sidebarCinnabarBtn->setFixedSize(52, 48);
+    sidebarCinnabarBtn->setCursor(Qt::PointingHandCursor);
+    sidebarCinnabarBtn->setToolTip(tr("Cinnabar (Rust)"));
+
+    sidebarGdkBtn = new QPushButton(QIcon(":/icons/wine"), "");
+    sidebarGdkBtn->setObjectName("SidebarBtn");
+    sidebarGdkBtn->setIconSize(QSize(26, 26));
+    sidebarGdkBtn->setFixedSize(52, 48);
+    sidebarGdkBtn->setCursor(Qt::PointingHandCursor);
+    sidebarGdkBtn->setToolTip(tr("GDK (Windows)"));
 
     sidebarDiscordBtn = new QPushButton(QIcon(":/icons/discord"), "");
     sidebarDiscordBtn->setObjectName("SidebarBtn");
@@ -262,13 +273,15 @@ void LauncherWindow::setupUi() {
     sidebarSettingsBtn->setCursor(Qt::PointingHandCursor);
     sidebarSettingsBtn->setToolTip(tr("Settings"));
 
-    sidebarLayout->addWidget(sidebarTrinityBtn);
-    sidebarLayout->addWidget(sidebarContentBtn);
-    sidebarLayout->addWidget(sidebarDiscordBtn);
-    sidebarLayout->addWidget(sidebarAboutBtn);
-    sidebarLayout->addWidget(sidebarLogBtn);
-    sidebarLayout->addStretch();
-    sidebarLayout->addWidget(sidebarSettingsBtn); // Settings al fondo
+    m_sidebarLayout->addWidget(sidebarTrinityBtn);
+    m_sidebarLayout->addWidget(sidebarContentBtn);
+    m_sidebarLayout->addWidget(sidebarCinnabarBtn);
+    m_sidebarLayout->addWidget(sidebarGdkBtn);
+    m_sidebarLayout->addWidget(sidebarDiscordBtn);
+    m_sidebarLayout->addWidget(sidebarAboutBtn);
+    m_sidebarLayout->addWidget(sidebarLogBtn);
+    m_sidebarLayout->addStretch();
+    m_sidebarLayout->addWidget(sidebarSettingsBtn); // Settings al fondo
     windowLayout->addWidget(sidebar);
 
     // --- Vertical divider ---
@@ -440,7 +453,13 @@ void LauncherWindow::setupUi() {
     TrinitoWindow *contentManager = new TrinitoWindow(this, this);
     contentStack->addWidget(contentManager);
 
-    // === Page 2: Discord ===
+    // === Page 2: Cinnabar (Rust) ===
+    contentStack->addWidget(new CinnabarTab(this));
+
+    // === Page 3: GDK (Windows) ===
+    contentStack->addWidget(new GdkTab(this));
+
+    // === Page 4: Discord ===
     QWidget *discordPage = new QWidget();
     QVBoxLayout *discordLayout = new QVBoxLayout(discordPage);
     discordLayout->setContentsMargins(40, 40, 40, 40);
@@ -516,7 +535,7 @@ void LauncherWindow::setupUi() {
     discordLayout->addStretch();
     contentStack->addWidget(discordPage);
 
-    // === Page 3: About ===
+    // === Page 5: About ===
     QWidget *aboutPage = new QWidget();
     QVBoxLayout *aboutLayout = new QVBoxLayout(aboutPage);
     aboutLayout->setContentsMargins(0, 0, 0, 0);
@@ -623,47 +642,16 @@ void LauncherWindow::setupUi() {
 
     contentStack->addWidget(aboutPage);
 
-    // === Page 4: Log ===
+    // === Page 6: Log ===
     QWidget *logPage = createLogPage();
     contentStack->addWidget(logPage);
 
-    // === Page 5: Settings ===
+    // === Page 7: Settings ===
     contentStack->addWidget(createSettingsPage());
 
-    contentStack->setCurrentIndex(0);
-
-    // Helper lambda to update all sidebar button styles
-    auto updateSidebar = [this](int activeIndex) {
-        contentStack->setCurrentIndex(activeIndex);
-        QPushButton *btns[] = {sidebarTrinityBtn, sidebarContentBtn,
-                               sidebarDiscordBtn, sidebarAboutBtn,
-                               sidebarLogBtn, sidebarSettingsBtn};
-        for (int i = 0; i < 6; ++i) {
-            btns[i]->setObjectName(i == activeIndex ? "SidebarBtnActive" : "SidebarBtn");
-            btns[i]->style()->unpolish(btns[i]);
-            btns[i]->style()->polish(btns[i]);
-        }
-    };
-
-    // Sidebar button connections
-    connect(sidebarTrinityBtn, &QPushButton::clicked, this, [updateSidebar]() {
-        updateSidebar(0);
-    });
-    connect(sidebarContentBtn, &QPushButton::clicked, this, [updateSidebar]() {
-        updateSidebar(1);
-    });
-    connect(sidebarDiscordBtn, &QPushButton::clicked, this, [updateSidebar]() {
-        updateSidebar(2);
-    });
-    connect(sidebarAboutBtn, &QPushButton::clicked, this, [updateSidebar]() {
-        updateSidebar(3);
-    });
-    connect(sidebarLogBtn, &QPushButton::clicked, this, [updateSidebar]() {
-        updateSidebar(4);
-    });
-    connect(sidebarSettingsBtn, &QPushButton::clicked, this, [updateSidebar]() {
-        updateSidebar(5);
-    });
+    registerTabs();
+    loadTabOrder();
+    activateTab(QStringLiteral("trinity"));
 
     // Center the window
     setGeometry(
@@ -674,6 +662,192 @@ void LauncherWindow::setupUi() {
             QGuiApplication::primaryScreen()->availableGeometry()
         )
     );
+}
+
+void LauncherWindow::registerTabs() {
+    m_tabs = {
+        {QStringLiteral("trinity"), sidebarTrinityBtn, 0},
+        {QStringLiteral("content"), sidebarContentBtn, 1},
+        {QStringLiteral("cinnabar"), sidebarCinnabarBtn, 2},
+        {QStringLiteral("gdk"), sidebarGdkBtn, 3},
+        {QStringLiteral("discord"), sidebarDiscordBtn, 4},
+        {QStringLiteral("about"), sidebarAboutBtn, 5},
+        {QStringLiteral("log"), sidebarLogBtn, 6},
+        {QStringLiteral("settings"), sidebarSettingsBtn, 7},
+    };
+
+    for (const TabEntry &entry : m_tabs) {
+        entry.button->setToolTip(
+            entry.button->toolTip() + QLatin1Char('\n')
+            + tr("Right-click to reorder tabs"));
+        entry.button->setContextMenuPolicy(Qt::CustomContextMenu);
+        connect(entry.button, &QWidget::customContextMenuRequested, this,
+                [this, id = entry.id](const QPoint &position) {
+                    showTabMenu(id, position);
+                });
+        connect(entry.button, &QPushButton::clicked, this,
+                [this, id = entry.id]() { activateTab(id); });
+    }
+}
+
+QStringList LauncherWindow::defaultTabOrder() const {
+    QStringList order;
+    order.reserve(m_tabs.size());
+    for (const TabEntry &entry : m_tabs)
+        order.append(entry.id);
+    return order;
+}
+
+QString LauncherWindow::tabOrderSettingsPath() const {
+    QString base = qEnvironmentVariable("XDG_CONFIG_HOME");
+    if (base.isEmpty() || !QDir::isAbsolutePath(base)
+        || QDir::cleanPath(base).startsWith("/app")) {
+        const QString appId = qEnvironmentVariable("FLATPAK_ID");
+        if (VersionManager::isFlatpak() && !appId.isEmpty())
+            base = QDir::homePath() + "/.var/app/" + appId + "/config";
+        else
+            base = QDir::homePath() + "/.config";
+    }
+    return QDir::cleanPath(base) + "/trinity-launcher/tabs.ini";
+}
+
+void LauncherWindow::loadTabOrder() {
+    QSettings settings(tabOrderSettingsPath(), QSettings::IniFormat);
+    applyTabOrder(settings.value(QStringLiteral("tabs/order")).toStringList(),
+                  false);
+}
+
+void LauncherWindow::applyTabOrder(const QStringList &order, bool persist) {
+    QStringList clean;
+    for (const QString &id : order) {
+        if (tabButtonForId(id) && !clean.contains(id))
+            clean.append(id);
+    }
+    for (const QString &id : defaultTabOrder()) {
+        if (!clean.contains(id))
+            clean.append(id);
+    }
+
+    m_tabOrder = clean;
+    rebuildSidebarLayout();
+
+    if (!persist)
+        return;
+    QDir().mkpath(QFileInfo(tabOrderSettingsPath()).absolutePath());
+    QSettings settings(tabOrderSettingsPath(), QSettings::IniFormat);
+    settings.setValue(QStringLiteral("tabs/order"), m_tabOrder);
+    settings.sync();
+}
+
+void LauncherWindow::rebuildSidebarLayout() {
+    if (!m_sidebarLayout)
+        return;
+
+    while (QLayoutItem *item = m_sidebarLayout->takeAt(0))
+        delete item;
+
+    const bool pinSettingsAtBottom = !m_tabOrder.isEmpty()
+        && m_tabOrder.last() == QLatin1String("settings");
+    for (const QString &id : m_tabOrder) {
+        if (pinSettingsAtBottom && id == QLatin1String("settings"))
+            m_sidebarLayout->addStretch();
+        if (QPushButton *button = tabButtonForId(id))
+            m_sidebarLayout->addWidget(button);
+    }
+    if (!pinSettingsAtBottom)
+        m_sidebarLayout->addStretch();
+}
+
+void LauncherWindow::activateTab(const QString &id) {
+    const int page = pageIndexForId(id);
+    if (page < 0)
+        return;
+
+    m_activeTabId = id;
+    contentStack->setCurrentIndex(page);
+    for (const TabEntry &entry : m_tabs) {
+        entry.button->setObjectName(entry.id == id ? "SidebarBtnActive"
+                                                   : "SidebarBtn");
+        entry.button->style()->unpolish(entry.button);
+        entry.button->style()->polish(entry.button);
+    }
+}
+
+void LauncherWindow::showTabMenu(const QString &id, const QPoint &position) {
+    QPushButton *button = tabButtonForId(id);
+    if (!button)
+        return;
+
+    const int index = m_tabOrder.indexOf(id);
+    const int last = m_tabOrder.size() - 1;
+
+    QMenu menu(this);
+    QAction *moveUp = menu.addAction(tr("Move up"));
+    moveUp->setEnabled(index > 0);
+    QAction *moveDown = menu.addAction(tr("Move down"));
+    moveDown->setEnabled(index >= 0 && index < last);
+    menu.addSeparator();
+    QAction *moveStart = menu.addAction(tr("Move to start"));
+    moveStart->setEnabled(index > 0);
+    QAction *moveEnd = menu.addAction(tr("Move to end"));
+    moveEnd->setEnabled(index >= 0 && index < last);
+    menu.addSeparator();
+    QAction *reset = menu.addAction(tr("Reset default order"));
+
+    QAction *chosen = menu.exec(button->mapToGlobal(position));
+    if (!chosen)
+        return;
+
+    if (chosen == moveUp)
+        moveTabBy(id, -1);
+    else if (chosen == moveDown)
+        moveTabBy(id, 1);
+    else if (chosen == moveStart)
+        moveTabTo(id, 0);
+    else if (chosen == moveEnd)
+        moveTabTo(id, last);
+    else if (chosen == reset) {
+        QSettings settings(tabOrderSettingsPath(), QSettings::IniFormat);
+        settings.remove(QStringLiteral("tabs/order"));
+        settings.sync();
+        applyTabOrder(defaultTabOrder(), false);
+        activateTab(m_activeTabId);
+    }
+}
+
+void LauncherWindow::moveTabBy(const QString &id, int delta) {
+    const int index = m_tabOrder.indexOf(id);
+    if (index < 0)
+        return;
+    moveTabTo(id, index + delta);
+}
+
+void LauncherWindow::moveTabTo(const QString &id, int index) {
+    const int current = m_tabOrder.indexOf(id);
+    if (current < 0 || index < 0 || index >= m_tabOrder.size()
+        || current == index)
+        return;
+
+    QStringList order = m_tabOrder;
+    order.move(current, index);
+    applyTabOrder(order, true);
+    activateTab(m_activeTabId);
+}
+
+int LauncherWindow::pageIndexForId(const QString &id) const {
+    for (const TabEntry &entry : m_tabs) {
+        if (entry.id == id)
+            return entry.pageIndex;
+    }
+    return -1;
+}
+
+QPushButton *LauncherWindow::tabButtonForId(const QString &id) const {
+    for (const TabEntry &entry : m_tabs) {
+        if (entry.id == id)
+            return entry.button;
+    }
+    return nullptr;
 }
 
 void LauncherWindow::setupConnections() {
@@ -1798,6 +1972,8 @@ QWidget *LauncherWindow::createSettingsPage() {
     QList<IconEntry> icons = {
         { tr("Trinity (Home)"),   "icon/trinity",  ":/icons/cube-w",  sidebarTrinityBtn },
         { tr("Content Manager"),  "icon/content",  ":/icons/config",  sidebarContentBtn },
+        { tr("Cinnabar (Rust)"),  "icon/cinnabar", ":/icons/rust",    sidebarCinnabarBtn },
+        { tr("GDK (Windows)"),    "icon/gdk",      ":/icons/wine",    sidebarGdkBtn     },
         { tr("Discord"),          "icon/discord",  ":/icons/discord", sidebarDiscordBtn },
         { tr("About"),            "icon/about",    ":/icons/heart",   sidebarAboutBtn   },
         { tr("Log"),              "icon/log",      ":/icons/warns",   sidebarLogBtn     },
