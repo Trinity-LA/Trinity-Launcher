@@ -8,9 +8,22 @@ set(UI_HEADERS
     "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/widgets/version_selector.hpp"
     "${TRINITY_INCLUDE_DIR}/TrinityLib/ui/app_helpers.hpp")
 
-set(UI_SOURCES windows/launcher_window.cpp windows/trinito_window.cpp
-               windows/cinnabar_tab.cpp windows/gdk_tab.cpp
-               dialogs/extract_dialog.cpp widgets/version_selector.cpp)
+set(UI_SOURCES
+    windows/launcher_window.cpp
+    windows/launcher_pages.cpp
+    windows/launcher_actions.cpp
+    windows/launcher_settings.cpp
+    windows/launcher_theme.cpp
+    windows/launcher_tour.cpp
+    windows/trinito_window.cpp
+    windows/trinito_instances_tab.cpp
+    windows/trinito_pack_tabs.cpp
+    windows/trinito_shaders_tab.cpp
+    windows/trinito_info_tabs.cpp
+    windows/cinnabar_tab.cpp
+    windows/gdk_tab.cpp
+    dialogs/extract_dialog.cpp
+    widgets/version_selector.cpp)
 
 add_library(TrinityUI STATIC ${UI_SOURCES} ${UI_HEADERS})
 

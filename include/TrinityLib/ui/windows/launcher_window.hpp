@@ -17,10 +17,15 @@
 #include <QStringList>
 #include <QVector>
 
+class CinnabarTab;
+class GdkTab;
+
 class LauncherWindow : public QWidget {
         Q_OBJECT
 
     public:
+        enum class Engine { Android, Rust, Gdk };
+
         explicit LauncherWindow(QWidget *parent = nullptr);
 
     protected:
@@ -49,11 +54,12 @@ class LauncherWindow : public QWidget {
         void onImportClicked();
         void createDesktopShortcut();
         void onLanguageChanged(int index);
+        void showExtractDialog();
 
     private slots:
         void onVersionSelected(QListWidgetItem *item);
         void onVersionComboChanged(int index);
-        void showExtractDialog();
+        void onEngineChanged(int index);
         void launchGame();
 
     private:
@@ -77,8 +83,9 @@ class LauncherWindow : public QWidget {
         QPushButton *exportButton; // Placeholder
         QPushButton *deleteButton; // Placeholder
         QPushButton *importButton; //
-        // Top Bar
-        QPushButton *extractButton;
+        // Dock
+        QComboBox *engineCombo = nullptr;
+        QLabel *engineHintLabel = nullptr;
         QStackedWidget *contentStack;
         QVBoxLayout *m_sidebarLayout = nullptr;
         QPushButton *sidebarTrinityBtn;
@@ -99,6 +106,19 @@ class LauncherWindow : public QWidget {
         QTextEdit *logTextEdit;            // Log output display
 
         GameLauncher *m_gameLauncher;
+        CinnabarTab *m_cinnabarTab = nullptr;
+        GdkTab *m_gdkTab = nullptr;
+        bool m_loadingVersions = false;
+
+        struct EngineSpec {
+            Engine engine;
+            const char *settingsKey;
+            const char *iconPath;
+            const char *label;
+            const char *statusText;
+        };
+        static const QVector<EngineSpec> &engineSpecs();
+        static const EngineSpec *findEngineSpec(Engine engine);
 
         struct TabEntry {
             QString id;
@@ -124,8 +144,14 @@ class LauncherWindow : public QWidget {
 
         void setupUi();
         void setupConnections();
+        Engine selectedEngine() const;
+        void updateLaunchState();
         void updateContextPanel(const QString &versionName);
+        void showOnboardingTour();
         bool copyDirectory(const QString &srcPath, const QString &dstPath);
+        QWidget *createLauncherPage();
+        QWidget *createDiscordPage();
+        QWidget *createAboutPage();
         QWidget *createSettingsPage();
         QWidget *createLogPage();
         void applyTheme(const QString &accent, const QString &bg,

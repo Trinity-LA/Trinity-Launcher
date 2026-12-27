@@ -207,6 +207,10 @@ GdkTab::GdkTab(QWidget *parent) : QWidget(parent) {
 
 GdkTab::~GdkTab() = default;
 
+void GdkTab::requestOpen() {
+    onOpenClicked();
+}
+
 void GdkTab::showEvent(QShowEvent *event) {
     QWidget::showEvent(event);
     if (m_releaseChecked)

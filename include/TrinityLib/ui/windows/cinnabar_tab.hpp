@@ -23,6 +23,8 @@ class CinnabarTab : public QWidget {
         explicit CinnabarTab(QWidget *parent = nullptr);
         ~CinnabarTab() override;
 
+        void requestPlay();
+
     protected:
         void showEvent(QShowEvent *event) override;
 

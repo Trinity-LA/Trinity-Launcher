@@ -5,6 +5,7 @@
         <file alias="Pixellari.ttf">fonts/Pixellari.ttf</file>
     </qresource>
     <qresource prefix="/icons">
+        <file alias="android">icons/android.png</file>
         <file alias="appicon">icons/appicon.png</file>
         <file alias="cube">icons/cube.png</file>
         <file alias="cube-w">icons/cube-w.png</file>
