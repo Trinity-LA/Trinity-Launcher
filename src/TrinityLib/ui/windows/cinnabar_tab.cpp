@@ -311,6 +311,10 @@ CinnabarTab::CinnabarTab(QWidget *parent) : QWidget(parent) {
 
 CinnabarTab::~CinnabarTab() = default;
 
+void CinnabarTab::requestPlay() {
+    onPlayClicked();
+}
+
 void CinnabarTab::showEvent(QShowEvent *event) {
     QWidget::showEvent(event);
     if (m_releaseChecked)

@@ -24,6 +24,7 @@ private:
     void installItem(const QString &sourcePath, const QString &targetSubdir);
 
     QWidget *createManageTab(const QString &packType, const QString &displayName);
+    QListWidget **packListSlot(const QString &packType);
     void loadPacks(const QString &packType, QListWidget *listWidget);
     void togglePack(const QString &packType, const QString &packName, bool enable);
 

@@ -22,6 +22,8 @@ class GdkTab : public QWidget {
         explicit GdkTab(QWidget *parent = nullptr);
         ~GdkTab() override;
 
+        void requestOpen();
+
     protected:
         void showEvent(QShowEvent *event) override;
 
